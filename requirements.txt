@@ -1,0 +1,10 @@
+torch
+torchvision
+numpy==1.26.4
+pandas==2.2.2
+opencv-python
+matplotlib
+scikit-learn==1.5.1
+tqdm
+Pillow
+streamlit
